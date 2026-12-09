@@ -1,0 +1,83 @@
+#EXTM3U
+#EXT-X-SESSION-DATA:DATA-ID="com.xui.1_5_5r2"
+#EXTINF:-1 tvg-id="globo.sp.br" tvg-name="GLOBO SP H.265" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" group-title="CANAIS: GLOBO CAPITAIS  - ✨",GLOBO SP H.265
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168916.ts
+#EXTINF:-1 tvg-id="globo.sp.br" tvg-name="GLOBO SP FHD" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" group-title="CANAIS: GLOBO CAPITAIS  - ✨",GLOBO SP FHD
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168917.ts
+#EXTINF:-1 tvg-id="globo.sp.br" tvg-name="GLOBO SP HD" tvg-logo="http://www.fontedecanais.dev/logos/canais/globo.png" group-title="CANAIS: GLOBO CAPITAIS  - ✨",GLOBO SP HD
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/1168918.ts
+#EXTINF:-1 tvg-id="sbt.br" tvg-name="SBT FHD" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" group-title="CANAIS: SBT ✨",SBT FHD
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/9082.ts
+#EXTINF:-1 tvg-id="sbt.br" tvg-name="SBT FHD ¹" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" group-title="CANAIS: SBT ✨",SBT FHD ¹
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/81580.ts
+#EXTINF:-1 tvg-id="sbt.br" tvg-name="SBT FHD ²" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" group-title="CANAIS: SBT ✨",SBT FHD ²
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/81610.ts
+#EXTINF:-1 tvg-id="sbt.br" tvg-name="SBT" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" group-title="CANAIS: SBT ✨",SBT
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/26722.ts
+#EXTINF:-1 tvg-id="sbt.br" tvg-name="SBT HD" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" group-title="CANAIS: SBT ✨",SBT HD
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/9084.ts
+#EXTINF:-1 tvg-id="sbt.br" tvg-name="SBT HD ¹" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" group-title="CANAIS: SBT ✨",SBT HD ¹
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/30120.ts
+#EXTINF:-1 tvg-id="band.br" tvg-name="BAND SP FHD  H.265" tvg-logo="http://1.bp.blogspot.com/-7wD5BCJxD9Y/Xk70MQFgPEI/AAAAAAAACDQ/BpR4PcQ1ou48cOLmC77yc1mz9xkZ0zssgCLcBGAsYHQ/s1600/band_2.png" group-title="CANAIS: BAND ✨",BAND SP FHD  H.265
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/107926.ts
+#EXTINF:-1 tvg-id="band.br" tvg-name="BAND SP FHD" tvg-logo="http://1.bp.blogspot.com/-7wD5BCJxD9Y/Xk70MQFgPEI/AAAAAAAACDQ/BpR4PcQ1ou48cOLmC77yc1mz9xkZ0zssgCLcBGAsYHQ/s1600/band_2.png" group-title="CANAIS: BAND ✨",BAND SP FHD
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/20525.ts
+#EXTINF:-1 tvg-id="band.br" tvg-name="BAND SP FHD ¹" tvg-logo="http://1.bp.blogspot.com/-7wD5BCJxD9Y/Xk70MQFgPEI/AAAAAAAACDQ/BpR4PcQ1ou48cOLmC77yc1mz9xkZ0zssgCLcBGAsYHQ/s1600/band_2.png" group-title="CANAIS: BAND ✨",BAND SP FHD ¹
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/43031.ts
+#EXTINF:-1 tvg-id="band.br" tvg-name="BAND SP HD" tvg-logo="http://1.bp.blogspot.com/-7wD5BCJxD9Y/Xk70MQFgPEI/AAAAAAAACDQ/BpR4PcQ1ou48cOLmC77yc1mz9xkZ0zssgCLcBGAsYHQ/s1600/band_2.png" group-title="CANAIS: BAND ✨",BAND SP HD
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/8660.ts
+#EXTINF:-1 tvg-id="band.br" tvg-name="BAND SP HD ¹" tvg-logo="http://1.bp.blogspot.com/-7wD5BCJxD9Y/Xk70MQFgPEI/AAAAAAAACDQ/BpR4PcQ1ou48cOLmC77yc1mz9xkZ0zssgCLcBGAsYHQ/s1600/band_2.png" group-title="CANAIS: BAND ✨",BAND SP HD ¹
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/31029.ts#EXTINF:-1 tvg-id="record.br" tvg-name="RECORD SP FHD H.265" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="CANAIS: RECORD ✨",RECORD SP FHD H.265
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/82755.ts
+#EXTINF:-1 tvg-id="record.br" tvg-name="RECORD SP FHD" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="CANAIS: RECORD ✨",RECORD SP FHD
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/9068.ts
+#EXTINF:-1 tvg-id="record.br" tvg-name="RECORD SP HD" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="CANAIS: RECORD ✨",RECORD SP HD
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/12888.ts
+#EXTINF:-1 tvg-id="" tvg-name="RECORD SP HD ¹" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="CANAIS: RECORD ✨",RECORD SP HD ¹
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/38065.ts
+#EXTINF:-1 tvg-id="record.br" tvg-name="RECORD HD ¹" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="CANAIS: RECORD ✨",RECORD HD ¹
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/35842.ts
+#EXTINF:-1 tvg-id="history.br" tvg-name="HISTORY FHD H.265" tvg-logo="http://topxz.live/logos/Documentarios/HISTORY.png" group-title="CANAIS: DOCUMENTÁRIOS ✨",HISTORY FHD H.265
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/304495.ts
+#EXTINF:-1 tvg-id="history.br" tvg-name="HISTORY" tvg-logo="http://topxz.live/logos/Documentarios/HISTORY.png" group-title="CANAIS: DOCUMENTÁRIOS ✨",HISTORY
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/304497.ts
+#EXTINF:-1 tvg-id="history.br" tvg-name="HISTORY FHD" tvg-logo="http://topxz.live/logos/Documentarios/HISTORY.png" group-title="CANAIS: DOCUMENTÁRIOS ✨",HISTORY FHD
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/304494.ts
+#EXTINF:-1 tvg-id="history.br" tvg-name="HISTORY HD" tvg-logo="http://topxz.live/logos/Documentarios/HISTORY.png" group-title="CANAIS: DOCUMENTÁRIOS ✨",HISTORY HD
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/304496.ts
+#EXTINF:-1 tvg-id="history.2.br" tvg-name="HISTORY 2 FHD H.265" tvg-logo="http://topxz.live/logos/Documentarios/H2.png" group-title="CANAIS: DOCUMENTÁRIOS ✨",HISTORY 2 FHD H.265
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/304499.ts
+#EXTINF:-1 tvg-id="history.2.br" tvg-name="HISTORY 2" tvg-logo="http://topxz.live/logos/Documentarios/H2.png" group-title="CANAIS: DOCUMENTÁRIOS ✨",HISTORY 2
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/304501.ts
+#EXTINF:-1 tvg-id="history.2.br" tvg-name="HISTORY 2 FHD" tvg-logo="http://topxz.live/logos/Documentarios/H2.png" group-title="CANAIS: DOCUMENTÁRIOS ✨",HISTORY 2 FHD
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/304498.ts
+#EXTINF:-1 tvg-id="history.2.br" tvg-name="HISTORY 2 HD" tvg-logo="http://topxz.live/logos/Documentarios/H2.png" group-title="CANAIS: DOCUMENTÁRIOS ✨",HISTORY 2 HD
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/304500.ts
+#EXTINF:-1 tvg-id="discovery.home.and.health.br" tvg-name="DISCOVERY HOME & HEALTH FHD H.265" tvg-logo="http://1.bp.blogspot.com/-rcT1Fa94uEY/Xk70QDg9_VI/AAAAAAAACD8/dx5QGsd5jY4q9mzoovf_KlUpuD56__JwQCLcBGAsYHQ/s1600/discoveryhomehealth.png" group-title="CANAIS: DISCOVERY ✨",DISCOVERY HOME & HEALTH FHD H.265
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/91397.ts
+#EXTINF:-1 tvg-id="discovery.home.and.health.br" tvg-name="DISCOVERY HOME & HEALTH" tvg-logo="http://1.bp.blogspot.com/-rcT1Fa94uEY/Xk70QDg9_VI/AAAAAAAACD8/dx5QGsd5jY4q9mzoovf_KlUpuD56__JwQCLcBGAsYHQ/s1600/discoveryhomehealth.png" group-title="CANAIS: DISCOVERY ✨",DISCOVERY HOME & HEALTH
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/20757.ts
+#EXTINF:-1 tvg-id="discovery.home.and.health.br" tvg-name="DISCOVERY HOME & HEALTH FHD" tvg-logo="http://1.bp.blogspot.com/-rcT1Fa94uEY/Xk70QDg9_VI/AAAAAAAACD8/dx5QGsd5jY4q9mzoovf_KlUpuD56__JwQCLcBGAsYHQ/s1600/discoveryhomehealth.png" group-title="CANAIS: DISCOVERY ✨",DISCOVERY HOME & HEALTH FHD
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/8739.ts
+#EXTINF:-1 tvg-id="discovery.home.and.health.br" tvg-name="DISCOVERY HOME & HEALTH HD" tvg-logo="http://1.bp.blogspot.com/-rcT1Fa94uEY/Xk70QDg9_VI/AAAAAAAACD8/dx5QGsd5jY4q9mzoovf_KlUpuD56__JwQCLcBGAsYHQ/s1600/discoveryhomehealth.png" group-title="CANAIS: DISCOVERY ✨",DISCOVERY HOME & HEALTH HD
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/8740.ts
+#EXTINF:-1 tvg-id="discovery.home.and.health.br" tvg-name="DISCOVERY HOME & HEALT HD ¹" tvg-logo="http://1.bp.blogspot.com/-rcT1Fa94uEY/Xk70QDg9_VI/AAAAAAAACD8/dx5QGsd5jY4q9mzoovf_KlUpuD56__JwQCLcBGAsYHQ/s1600/discoveryhomehealth.png" group-title="CANAIS: DISCOVERY ✨",DISCOVERY HOME & HEALT HD ¹
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/93902.ts
+#EXTINF:-1 tvg-id="discovery.home.and.health.br" tvg-name="DISCOVERY  HOME & HEALTH HD ²" tvg-logo="http://1.bp.blogspot.com/-rcT1Fa94uEY/Xk70QDg9_VI/AAAAAAAACD8/dx5QGsd5jY4q9mzoovf_KlUpuD56__JwQCLcBGAsYHQ/s1600/discoveryhomehealth.png" group-title="CANAIS: DISCOVERY ✨",DISCOVERY  HOME & HEALTH HD ²
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/30149.ts
+#EXTINF:-1 tvg-id="globoplay.novelas.br" tvg-name="NOVELAS GLOBOPLAY FHD H.265" tvg-logo="https://gkpb.com.br/wp-content/uploads/2025/05/globoplay-novelas-gkpb.jpg" group-title="CANAIS: NOVELAS GLOBOPLAY ✨",NOVELAS GLOBOPLAY FHD H.265
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/107983.ts
+#EXTINF:-1 tvg-id="globoplay.novelas.br" tvg-name="NOVELAS GLOBOPLAY" tvg-logo="http://gkpb.com.br/wp-content/uploads/2025/05/globoplay-novelas-gkpb.jpg" group-title="CANAIS: NOVELAS GLOBOPLAY ✨",NOVELAS GLOBOPLAY
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/13496.ts
+#EXTINF:-1 tvg-id="globoplay.novelas.br" tvg-name="NOVELAS GLOBOPLAY ²" tvg-logo="http://gkpb.com.br/wp-content/uploads/2025/05/globoplay-novelas-gkpb.jpg" group-title="CANAIS: NOVELAS GLOBOPLAY ✨",NOVELAS GLOBOPLAY ²
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/43930.ts
+#EXTINF:-1 tvg-id="globoplay.novelas.br" tvg-name="NOVELAS GLOBOPLAY FHD" tvg-logo="http://gkpb.com.br/wp-content/uploads/2025/05/globoplay-novelas-gkpb.jpg" group-title="CANAIS: VARIEDADES ✨",NOVELAS GLOBOPLAY FHD
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/9215.ts
+#EXTINF:-1 tvg-id="globoplay.novelas.br" tvg-name="NOVELAS GLOBOPLAY FHD*" tvg-logo="http://gkpb.com.br/wp-content/uploads/2025/05/globoplay-novelas-gkpb.jpg" group-title="CANAIS: NOVELAS GLOBOPLAY ✨",NOVELAS GLOBOPLAY FHD*
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/131428.ts
+#EXTINF:-1 tvg-id="globoplay.novelas.br" tvg-name="NOVELAS GLOBOPLAY HD" tvg-logo="http://gkpb.com.br/wp-content/uploads/2025/05/globoplay-novelas-gkpb.jpg" group-title="CANAIS: NOVELAS GLOBOPLAY ✨",NOVELAS GLOBOPLAY HD
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/9216.ts
+#EXTINF:-1 tvg-id="globoplay.novelas.br" tvg-name="NOVELAS GLOBOPLAY HD ¹" tvg-logo="http://gkpb.com.br/wp-content/uploads/2025/05/globoplay-novelas-gkpb.jpg" group-title="CANAIS: NOVELAS GLOBOPLAY ✨",NOVELAS GLOBOPLAY HD ¹
+http://encontreaquix.org:80/3llohwk4g9/kwf099q30o/33453.ts
+#EXTINF:-1 tvg-id="globoplay.novelas.br" tvg-name="ANIMAL" tvg-logo="http://gkpb.com.br/wp-content/uploads/2025/05/globoplay-novelas-gkpb.jpg" group-title="CANAIS: NOVELAS GLOBOPLAY ✨",NOVELAS GLOBOPLAY HD ¹
+https://hls.redecanaisby.cv:8443/live/1796802170/ifSA0RZSKNxV6cl18YJInw/animal-planet/live.m3u8
